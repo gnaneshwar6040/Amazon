@@ -1,13 +1,53 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  .dis-block{
+    display: block !important;
+  }
+.dis-none{
+  display: none !important;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+.search-dropdown{
+  position: absolute;
+  width: 100%;
+  background-color: #fff;
+  z-index: 1000;
+  top: 40px;
+  border: 2px solid #e5e5e5;
+  padding: 10px;
+}
+
+
+.suggestion-item{
+  height: 35px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.suggestion-item:hover{
+  background-color: #e5e5e5;
+}
+
+.amazon-pointer{
+  cursor: pointer;
+}
+
+.cart-flex{
+      display: flex
+;
+    justify-content: center;
+    align-items: center;
+    min-width: 104px;
+    background-color: var(--__dChNmAmGoMXsPxT, #fff);
+    box-sizing: border-box;
+    border-color: var(--__dChw-LQy8mGoMXsTxp, #ffd814);
+    border-start-start-radius: var(--__TxpmBloYu, 6.25rem);
+    border-start-end-radius: var(--__TxpmBloYu, 6.25rem);
+    border-end-start-radius: var(--__TxpmBloYu, 6.25rem);
+    border-end-end-radius: var(--__TxpmBloYu, 6.25rem);
+    border-style: solid;
+    border-width: var(--__TxpzNy01x, .1875rem);
+    overflow: hidden;
+}
+
+.list-style-type{
+  list-style-type:none;
 }
